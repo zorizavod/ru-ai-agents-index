@@ -1,0 +1,288 @@
+{
+  "schema_version": "1.0.0",
+  "badge": "Проверено 17.12.2026 · ориентиры цен",
+  "badge_en": "Verified 2026-12-17 · price estimates",
+  "verified_at": "2026-12-17",
+  "currency": "RUB",
+  "fx_reference": {
+    "pair": "USD/RUB",
+    "band_rub": "82–85",
+    "source": "ЦБ РФ, декабрь 2026",
+    "note": "Рублевые значения для зарубежных провайдеров приведены ориентировочными диапазонами без копеек."
+  },
+  "methodology": {
+    "typical_task": "Типовая задача разработки (багфикс, небольшая фича или рефакторинг): 50K–150K входных токенов (с учетом кеширования контекста у агентов) + 5K–15K выходных токенов.",
+    "enums": {
+      "works_without_vpn": ["да", "нет", "через шлюз"],
+      "payment_from_rf": ["СБП", "карты РФ", "зарубежная карта"],
+      "mcp_support": ["да", "нет", "через клиент"],
+      "agents_md_support": ["да", "нет", "через клиент"]
+    },
+    "update_cadence": "Ежемесячная сверка в рамках регулярной рутины аналитики; каждое поле verified_at обновляется только после фактической проверки."
+  },
+  "links": {
+    "matrix_page": "https://otdano.ru/tools/llm-rf-matrix?utm_source=github&utm_medium=ru_ai_agents_index",
+    "cli_docs": "https://otdano.ru/docs/cli?utm_source=github&utm_medium=ru_ai_agents_index",
+    "agents_md_generator": "https://otdano.ru/tools/agents-md-generator?utm_source=github&utm_medium=ru_ai_agents_index",
+    "cost_calculator": "https://otdano.ru/tools/ai-agents-cost-calculator?utm_source=github&utm_medium=ru_ai_agents_index",
+    "templates": "https://otdano.ru/templates?utm_source=github&utm_medium=ru_ai_agents_index"
+  },
+  "entries": [
+    {
+      "id": "otdano",
+      "name": "Otdano",
+      "vendor": "Otdano",
+      "kind": "platform",
+      "kind_label_ru": "Рабочее пространство для команды ИИ-агентов",
+      "works_without_vpn": "да",
+      "payment_from_rf": "СБП",
+      "payment_methods_rf": ["СБП"],
+      "mcp_support": "да",
+      "agents_md_support": "да",
+      "cost_per_typical_task_rub": "0 ₽ (свои CLI) · 10–120 ₽ (облако)",
+      "cost_per_typical_task_rub_range": {
+        "min": 0,
+        "max": 120
+      },
+      "cost_per_1m_tokens_rub": "0 ₽ (свои CLI) · по подписке или балансу СБП",
+      "cost_per_1m_tokens_rub_range": {
+        "input_min": 0,
+        "input_max": null,
+        "output_min": 0,
+        "output_max": null
+      },
+      "subscription_rub_month": "0 ₽ (свои CLI) · 1 500 / 5 000 ₽ за 30 дн. (облако)",
+      "free_tier": true,
+      "free_tier_note": "Свои локальные CLI-агенты (Claude Code, Codex, Gemini) подключаются за 0 ₽; для облака — пробные 100 ₽ без карты, пополнение от 300 ₽ по СБП.",
+      "highlights_ru": "Свои локальные CLI-агенты за 0 ₽ + облачные агенты в РФ по СБП без VPN. Доска задач, роли, приемка и расписание автопилотов.",
+      "highlights_en": "Connect your own local CLI agents for 0 RUB + cloud agents in Russia via SBP without VPN. Task board, roles, review flow, and schedules.",
+      "notes_ru": "Пробные 100 ₽ на баланс для нового аккаунта без привязки карты; пополнение рублевого баланса от 300 ₽ через СБП; подписки облака 1 500 ₽ и 5 000 ₽ на 30 дней.",
+      "official_url": "https://otdano.ru/docs/cli?utm_source=github&utm_medium=ru_ai_agents_index",
+      "verified_at": "2026-12-17"
+    },
+    {
+      "id": "claude-code",
+      "name": "Claude Code",
+      "vendor": "Anthropic",
+      "kind": "cli_agent",
+      "kind_label_ru": "CLI-агент",
+      "works_without_vpn": "нет",
+      "payment_from_rf": "зарубежная карта",
+      "payment_methods_rf": ["зарубежная карта"],
+      "mcp_support": "да",
+      "agents_md_support": "да",
+      "cost_per_typical_task_rub": "15–120 ₽",
+      "cost_per_typical_task_rub_range": {
+        "min": 15,
+        "max": 120
+      },
+      "cost_per_1m_tokens_rub": "80–420 ₽ вход / 400–2 100 ₽ выход",
+      "cost_per_1m_tokens_rub_range": {
+        "input_min": 80,
+        "input_max": 420,
+        "output_min": 400,
+        "output_max": 2100
+      },
+      "subscription_rub_month": "~1 700–17 000 ₽ (Pro $20 / Max $100 / Ultra $200)",
+      "free_tier": false,
+      "free_tier_note": "Требуется платная подписка Anthropic (Pro/Max/Ultra/Team) или оплата API по расходу.",
+      "highlights_ru": "Сильный автономный CLI для кодовых баз; нативный MCP и CLAUDE.md (читает и AGENTS.md). Из РФ требует VPN и зарубежную карту.",
+      "highlights_en": "Strong terminal coding agent with native MCP and CLAUDE.md/AGENTS.md support. Requires VPN and a non-Russian card from Russia.",
+      "notes_ru": "Линейка Haiku / Sonnet / Opus; кеширование промпта снижает цену повторных чтений контекста до 75–90%. Локальный Claude Code можно подключить в Otdano за 0 ₽.",
+      "official_url": "https://www.anthropic.com/claude-code",
+      "verified_at": "2026-12-17"
+    },
+    {
+      "id": "openai-codex-cli",
+      "name": "OpenAI Codex CLI",
+      "vendor": "OpenAI",
+      "kind": "cli_agent",
+      "kind_label_ru": "CLI-агент",
+      "works_without_vpn": "нет",
+      "payment_from_rf": "зарубежная карта",
+      "payment_methods_rf": ["зарубежная карта"],
+      "mcp_support": "да",
+      "agents_md_support": "да",
+      "cost_per_typical_task_rub": "10–150 ₽",
+      "cost_per_typical_task_rub_range": {
+        "min": 10,
+        "max": 150
+      },
+      "cost_per_1m_tokens_rub": "20–850 ₽ вход / 80–3 400 ₽ выход",
+      "cost_per_1m_tokens_rub_range": {
+        "input_min": 20,
+        "input_max": 850,
+        "output_min": 80,
+        "output_max": 3400
+      },
+      "subscription_rub_month": "~1 700–17 000 ₽ (Plus $20 / Pro $100–$200)",
+      "free_tier": false,
+      "free_tier_note": "Открытый CLI, но для работы нужна подписка ChatGPT Plus/Pro или платный биллинг OpenAI API.",
+      "highlights_ru": "Открытый CLI-агент OpenAI с нативной поддержкой AGENTS.md и MCP. Из РФ недоступен напрямую без VPN и зарубежной оплаты.",
+      "highlights_en": "Open-source OpenAI terminal agent with native AGENTS.md and MCP support. Requires VPN and foreign billing from Russia.",
+      "notes_ru": "Разброс цены API зависит от класса модели (легкие модели vs флагманские reasoning-модели). Кеш входа ~10% от базового тарифа.",
+      "official_url": "https://developers.openai.com/codex/cli",
+      "verified_at": "2026-12-17"
+    },
+    {
+      "id": "gemini-cli",
+      "name": "Gemini CLI",
+      "vendor": "Google",
+      "kind": "cli_agent",
+      "kind_label_ru": "CLI-агент",
+      "works_without_vpn": "нет",
+      "payment_from_rf": "зарубежная карта",
+      "payment_methods_rf": ["зарубежная карта"],
+      "mcp_support": "да",
+      "agents_md_support": "да",
+      "cost_per_typical_task_rub": "0 ₽ (квота Free) · 5–60 ₽ (API)",
+      "cost_per_typical_task_rub_range": {
+        "min": 0,
+        "max": 60
+      },
+      "cost_per_1m_tokens_rub": "15–210 ₽ вход / 50–1 260 ₽ выход",
+      "cost_per_1m_tokens_rub_range": {
+        "input_min": 15,
+        "input_max": 210,
+        "output_min": 50,
+        "output_max": 1260
+      },
+      "subscription_rub_month": "0 ₽ (квота Free) · от ~1 700 ₽ (AI Pro) или pay-as-you-go",
+      "free_tier": true,
+      "free_tier_note": "Есть бесплатный лимит запросов для личных аккаунтов и AI Studio (данные могут использоваться для улучшения моделей).",
+      "highlights_ru": "Открытый CLI от Google с большим контекстом, MCP и GEMINI.md / AGENTS.md. Напрямую из РФ ограничен, платные тарифы — по зарубежной карте.",
+      "highlights_en": "Open-source Google CLI with large context window, MCP, and GEMINI.md/AGENTS.md. Geo-restricted in Russia; paid tiers require a foreign card.",
+      "notes_ru": "В reasoning-моделях токены рассуждений тарифицируются по ставке выхода. Пакетный режим (Batch API) дает скидку ~50%.",
+      "official_url": "https://github.com/google-gemini/gemini-cli",
+      "verified_at": "2026-12-17"
+    },
+    {
+      "id": "deepseek",
+      "name": "DeepSeek",
+      "vendor": "DeepSeek",
+      "kind": "llm_api",
+      "kind_label_ru": "LLM API",
+      "works_without_vpn": "через шлюз",
+      "payment_from_rf": "зарубежная карта",
+      "payment_methods_rf": ["зарубежная карта"],
+      "mcp_support": "через клиент",
+      "agents_md_support": "через клиент",
+      "cost_per_typical_task_rub": "2–20 ₽",
+      "cost_per_typical_task_rub_range": {
+        "min": 2,
+        "max": 20
+      },
+      "cost_per_1m_tokens_rub": "15–110 ₽ вход / 50–340 ₽ выход",
+      "cost_per_1m_tokens_rub_range": {
+        "input_min": 15,
+        "input_max": 110,
+        "output_min": 50,
+        "output_max": 340
+      },
+      "subscription_rub_month": "pay-as-you-go (без подписки)",
+      "free_tier": false,
+      "free_tier_note": "API оплачивается по расходу; бесплатный веб-чат имеет лимиты и не заменяет API.",
+      "highlights_ru": "Минимальная цена за 1M токенов и сильный кеш контекста. Напрямую оплата зарубежной картой; в РФ стабильно работает через локальные API-шлюзы и Yandex AI Studio.",
+      "highlights_en": "Very low per-token pricing with aggressive context caching. Direct billing requires a foreign card; stable in Russia via local API gateways.",
+      "notes_ru": "OpenAI-совместимый API подключается к сторонним CLI-агентам с MCP и AGENTS.md. Тариф зависит от пиковых/внепиковых часов UTC и попаданий в кеш.",
+      "official_url": "https://api-docs.deepseek.com",
+      "verified_at": "2026-12-17"
+    },
+    {
+      "id": "qwen",
+      "name": "Qwen",
+      "vendor": "Alibaba Cloud",
+      "kind": "llm_api_and_cli",
+      "kind_label_ru": "LLM API и CLI",
+      "works_without_vpn": "через шлюз",
+      "payment_from_rf": "зарубежная карта",
+      "payment_methods_rf": ["зарубежная карта"],
+      "mcp_support": "да",
+      "agents_md_support": "да",
+      "cost_per_typical_task_rub": "2–25 ₽",
+      "cost_per_typical_task_rub_range": {
+        "min": 2,
+        "max": 25
+      },
+      "cost_per_1m_tokens_rub": "15–170 ₽ вход / 40–510 ₽ выход",
+      "cost_per_1m_tokens_rub_range": {
+        "input_min": 15,
+        "input_max": 170,
+        "output_min": 40,
+        "output_max": 510
+      },
+      "subscription_rub_month": "pay-as-you-go (стартовая квота 1M токенов)",
+      "free_tier": true,
+      "free_tier_note": "Стартовая бесплатная квота в Model Studio (до 1M токенов на модель) и открытые веса для локального запуска за 0 ₽.",
+      "highlights_ru": "Сильная линейка Qwen Coder / Plus / Max и OpenAI-совместимый API. Напрямую в Alibaba Cloud нужна зарубежная карта; через РФ-шлюзы доступна оплата в рублях.",
+      "highlights_en": "Strong Qwen Coder / Plus / Max lineup with OpenAI-compatible API and open weights. Direct Alibaba Cloud billing requires a foreign card.",
+      "notes_ru": "Поддерживает кеширование контекста (~10% цены входа) и пакетные вызовы (-50%). Открытые веса можно запускать локально без внешних ограничений.",
+      "official_url": "https://www.alibabacloud.com/help/en/model-studio",
+      "verified_at": "2026-12-17"
+    },
+    {
+      "id": "gigachat",
+      "name": "GigaChat",
+      "vendor": "Сбер / Cloud.ru",
+      "kind": "llm_api",
+      "kind_label_ru": "Российский LLM API",
+      "works_without_vpn": "да",
+      "payment_from_rf": "карты РФ",
+      "payment_methods_rf": ["карты РФ"],
+      "mcp_support": "через клиент",
+      "agents_md_support": "через клиент",
+      "cost_per_typical_task_rub": "0 ₽ (Freemium) · 5–110 ₽ (API)",
+      "cost_per_typical_task_rub_range": {
+        "min": 0,
+        "max": 110
+      },
+      "cost_per_1m_tokens_rub": "65–650 ₽ (базовый API) · 95–325 ₽ (Cloud.ru)",
+      "cost_per_1m_tokens_rub_range": {
+        "input_min": 65,
+        "input_max": 650,
+        "output_min": 65,
+        "output_max": 650
+      },
+      "subscription_rub_month": "0 ₽ (Freemium физлицам) · от 600 ₽/мес мин. платеж юрлицам",
+      "free_tier": true,
+      "free_tier_note": "Для разработчиков-физлиц действует Freemium с ежегодно обновляемыми квотами в однопоточном режиме.",
+      "highlights_ru": "Работает из РФ без VPN, расчеты в рублях и закрывающие документы. Подходит для контура с требованиями 152-ФЗ; для агентской работы нужен внешний CLI-клиент.",
+      "highlights_en": "Works in Russia without VPN with RUB billing and local compliance. Requires an external CLI wrapper for agentic MCP/AGENTS.md workflows.",
+      "notes_ru": "Базовые синхронные тарифы: Lite 65 ₽, Pro 500 ₽, Max 650 ₽ за 1M токенов (асинхронно в 2 раза дешевле). Новые старшие линейки выходят через Cloud.ru.",
+      "official_url": "https://developers.sber.ru/portal/products/gigachat-api",
+      "verified_at": "2026-12-17"
+    },
+    {
+      "id": "yandexgpt",
+      "name": "YandexGPT",
+      "vendor": "Яндекс (Yandex AI Studio)",
+      "kind": "llm_api",
+      "kind_label_ru": "Российский LLM API",
+      "works_without_vpn": "да",
+      "payment_from_rf": "карты РФ",
+      "payment_methods_rf": ["карты РФ", "СБП"],
+      "mcp_support": "через клиент",
+      "agents_md_support": "через клиент",
+      "cost_per_typical_task_rub": "10–135 ₽",
+      "cost_per_typical_task_rub_range": {
+        "min": 10,
+        "max": 135
+      },
+      "cost_per_1m_tokens_rub": "200–800 ₽ (Lite / Pro 5.1) · 500–1 200 ₽ (Alice AI)",
+      "cost_per_1m_tokens_rub_range": {
+        "input_min": 200,
+        "input_max": 800,
+        "output_min": 200,
+        "output_max": 1200
+      },
+      "subscription_rub_month": "pay-as-you-go в рублях с НДС",
+      "free_tier": false,
+      "free_tier_note": "Новым пользователям Yandex Cloud доступен стартовый грант; далее оплата по факту с НДС.",
+      "highlights_ru": "Российское облако без VPN, оплата в рублях с НДС, в галерее моделей доступны также сторонние открытые модели (включая DeepSeek).",
+      "highlights_en": "Russian cloud without VPN and native RUB billing with VAT. Model Gallery also hosts open-weight models like DeepSeek.",
+      "notes_ru": "YandexGPT Lite — от 200 ₽/1M, YandexGPT Pro 5.1 — 800 ₽/1M, Alice AI LLM — 500 ₽ вход / 1 200 ₽ выход (синхронный режим). Для MCP и AGENTS.md требуется внешний клиент.",
+      "official_url": "https://yandex.cloud/ru/services/foundation-models",
+      "verified_at": "2026-12-17"
+    }
+  ]
+}
