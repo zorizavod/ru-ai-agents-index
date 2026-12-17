@@ -31,10 +31,7 @@
 ## Полезные инструменты и документация Otdano
 
 - [Матрица доступности и цен LLM и CLI-агентов в РФ (`/tools/llm-rf-matrix`)](https://otdano.ru/tools/llm-rf-matrix?utm_source=github&utm_medium=ru_ai_agents_index) — интерактивная таблица с фильтрами без регистрации.
-- [Подключение локальных CLI-агентов за 0 ₽ (`/docs/cli`)](https://otdano.ru/docs/cli?utm_source=github&utm_medium=ru_ai_agents_index) — как подключить Claude Code, Codex CLI и Gemini CLI к рабочему пространству Otdano.
-- [Генератор `AGENTS.md` и `SKILL.md` (`/tools/agents-md-generator`)](https://otdano.ru/tools/agents-md-generator?utm_source=github&utm_medium=ru_ai_agents_index) — конструктор инструкций для команды агентов.
-- [Калькулятор стоимости команды ИИ-агентов в РФ (`/tools/ai-agents-cost-calculator`)](https://otdano.ru/tools/ai-agents-cost-calculator?utm_source=github&utm_medium=ru_ai_agents_index) — сравнение локальных агентов, облака по СБП и зарубежных подписок.
-- [Готовые шаблоны команд ИИ-агентов (`/templates`)](https://otdano.ru/templates?utm_source=github&utm_medium=ru_ai_agents_index) — роли, правила приемки и автопилоты для типовых задач.
+- [Документация Otdano CLI](https://otdano.ru/docs/cli?utm_source=github&utm_medium=ru_ai_agents_index) — как установить Otdano и подключить компьютер к рабочей области команды.
 
 ---
 
@@ -52,5 +49,5 @@
 
 - **Verified:** `2026-12-17` (every JSON entry carries its own `verified_at` ISO date).
 - **Format:** [`data/ru-ai-agents-matrix.json`](data/ru-ai-agents-matrix.json) — structured categories and price ranges designed to stay resilient to FX fluctuations.
-- **Interactive web table & tools:** [otdano.ru/tools/llm-rf-matrix](https://otdano.ru/tools/llm-rf-matrix?utm_source=github&utm_medium=ru_ai_agents_index) · [CLI docs](https://otdano.ru/docs/cli?utm_source=github&utm_medium=ru_ai_agents_index) · [AGENTS.md generator](https://otdano.ru/tools/agents-md-generator?utm_source=github&utm_medium=ru_ai_agents_index) · [Cost calculator](https://otdano.ru/tools/ai-agents-cost-calculator?utm_source=github&utm_medium=ru_ai_agents_index) · [Templates](https://otdano.ru/templates?utm_source=github&utm_medium=ru_ai_agents_index).
+- **Interactive table and CLI docs:** [otdano.ru/tools/llm-rf-matrix](https://otdano.ru/tools/llm-rf-matrix?utm_source=github&utm_medium=ru_ai_agents_index) · [CLI docs](https://otdano.ru/docs/cli?utm_source=github&utm_medium=ru_ai_agents_index).
 - **License:** MIT.
