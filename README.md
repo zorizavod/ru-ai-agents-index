@@ -32,6 +32,9 @@
 
 - [Матрица доступности и цен LLM и CLI-агентов в РФ (`/tools/llm-rf-matrix`)](https://otdano.ru/tools/llm-rf-matrix?utm_source=github&utm_medium=ru_ai_agents_index) — интерактивная таблица с фильтрами без регистрации.
 - [Документация Otdano CLI](https://otdano.ru/docs/cli?utm_source=github&utm_medium=ru_ai_agents_index) — как установить Otdano и подключить компьютер к рабочей области команды.
+- [Генератор `AGENTS.md` и `SKILL.md` (`/tools/agents-md-generator`)](https://otdano.ru/tools/agents-md-generator?utm_source=github&utm_medium=ru_ai_agents_index&utm_campaign=tools5237&utm_content=readme_ru_agents_md) — конструктор инструкций для команды ИИ-агентов без регистрации.
+- [Калькулятор стоимости команды ИИ-агентов в РФ (`/tools/ai-agents-cost-calculator`)](https://otdano.ru/tools/ai-agents-cost-calculator?utm_source=github&utm_medium=ru_ai_agents_index&utm_campaign=tools5237&utm_content=readme_ru_cost_calc) — сравнение локальных агентов, облака по СБП и зарубежных подписок.
+- [Каталог шаблонов команд ИИ-агентов (`/templates`)](https://otdano.ru/templates?utm_source=github&utm_medium=ru_ai_agents_index&utm_campaign=tools5237&utm_content=readme_ru_templates) — роли, правила приемки и автопилоты (пример: [ревью кода и QA](https://otdano.ru/templates/code-review-qa?utm_source=github&utm_medium=ru_ai_agents_index&utm_campaign=tools5237&utm_content=readme_ru_code_review_qa)).
 
 ---
 
@@ -49,5 +52,5 @@
 
 - **Verified:** `2026-12-17` (every JSON entry carries its own `verified_at` ISO date).
 - **Format:** [`data/ru-ai-agents-matrix.json`](data/ru-ai-agents-matrix.json) — structured categories and price ranges designed to stay resilient to FX fluctuations.
-- **Interactive table and CLI docs:** [otdano.ru/tools/llm-rf-matrix](https://otdano.ru/tools/llm-rf-matrix?utm_source=github&utm_medium=ru_ai_agents_index) · [CLI docs](https://otdano.ru/docs/cli?utm_source=github&utm_medium=ru_ai_agents_index).
+- **Interactive web table & tools:** [otdano.ru/tools/llm-rf-matrix](https://otdano.ru/tools/llm-rf-matrix?utm_source=github&utm_medium=ru_ai_agents_index) · [CLI docs](https://otdano.ru/docs/cli?utm_source=github&utm_medium=ru_ai_agents_index) · [AGENTS.md generator](https://otdano.ru/tools/agents-md-generator?utm_source=github&utm_medium=ru_ai_agents_index&utm_campaign=tools5237&utm_content=readme_en_agents_md) · [Cost calculator](https://otdano.ru/tools/ai-agents-cost-calculator?utm_source=github&utm_medium=ru_ai_agents_index&utm_campaign=tools5237&utm_content=readme_en_cost_calc) · [Templates](https://otdano.ru/templates?utm_source=github&utm_medium=ru_ai_agents_index&utm_campaign=tools5237&utm_content=readme_en_templates) · [Code review example](https://otdano.ru/templates/code-review-qa?utm_source=github&utm_medium=ru_ai_agents_index&utm_campaign=tools5237&utm_content=readme_en_code_review_qa).
 - **License:** MIT.
