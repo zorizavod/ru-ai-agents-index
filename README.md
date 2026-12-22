@@ -1,5 +1,7 @@
 # Матрица доступности и цен LLM и CLI-агентов в РФ без VPN
 
+[Скачать матрицу в CSV и JSON и собрать локальную команду](https://github.com/zorizavod/ru-ai-agents-index/releases/tag/v1.0.0)
+
 > **Проверено 17.12.2026 · ориентиры цен**
 > Открытый MIT-датасет для разработчиков, соло-фаундеров и ИТ-команд в РФ (`1–15` человек).
 > Интерактивная версия с фильтрами: [otdano.ru/tools/llm-rf-matrix](https://otdano.ru/tools/llm-rf-matrix?utm_source=github&utm_medium=ru_ai_agents_index)
